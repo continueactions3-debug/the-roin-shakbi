@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "project": "THE ROIN SHAKBI v0.2 [Project C-29]",
+    "style_source": "Gemini layer style",
+    "deposited_by": "sron",
+    "integrated_by": "Adisan"
+  },
+  "_default": {
+    "color": "#00D4FF",
+    "alpha": "AA",
+    "extrude_m": 0,
+    "altitude_mode": "clampToGround"
+  },
+  "layers": {
+    "ports": {
+      "color": "#C9A227",
+      "alpha": "CC",
+      "extrude_m": 150,
+      "altitude_mode": "relativeToGround"
+    },
+    "pantoloan": {
+      "color": "#C9A227",
+      "alpha": "DD",
+      "extrude_m": 180,
+      "altitude_mode": "relativeToGround"
+    },
+    "surabaya": {
+      "color": "#22C55E",
+      "alpha": "CC",
+      "extrude_m": 160,
+      "altitude_mode": "relativeToGround"
+    },
+    "routes": {
+      "color": "#38BDF8",
+      "alpha": "99",
+      "extrude_m": 60,
+      "altitude_mode": "relativeToGround"
+    },
+    "warehouses": {
+      "color": "#F59E0B",
+      "alpha": "BB",
+      "extrude_m": 100,
+      "altitude_mode": "relativeToGround"
+    },
+    "wh01": {
+      "color": "#F59E0B",
+      "alpha": "BB",
+      "extrude_m": 90,
+      "altitude_mode": "relativeToGround"
+    },
+    "wh02": {
+      "color": "#F59E0B",
+      "alpha": "BB",
+      "extrude_m": 90,
+      "altitude_mode": "relativeToGround"
+    },
+    "wh03": {
+      "color": "#F59E0B",
+      "alpha": "BB",
+      "extrude_m": 90,
+      "altitude_mode": "relativeToGround"
+    },
+    "wh04": {
+      "color": "#F59E0B",
+      "alpha": "BB",
+      "extrude_m": 90,
+      "altitude_mode": "relativeToGround"
+    },
+    "suppliers": {
+      "color": "#94A3B8",
+      "alpha": "99",
+      "extrude_m": 40,
+      "altitude_mode": "relativeToGround"
+    }
+  }
+}

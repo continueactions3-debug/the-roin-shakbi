@@ -1,0 +1,13 @@
+name,location,core,platform_name,status,real_source,template_destination
+"Pantoloan / Palu port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Verified origin file in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Port & Hub sheet"
+"Surabaya / Tanjung Perak port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Reference point in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Corridor sheet"
+"Toli-Toli port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Reference point in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Port sheet"
+"Bitung port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Reference point in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Port sheet"
+"Baubau port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Reference point in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Port sheet"
+"Coconut stock in/out/balance","ai-team/gpt/c29_stock_movement_template.csv","Core 1","HUB PALU","NEXT STEP - NOT CONNECTED","Operational sheet unknown/not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Coconut Stock sheet"
+"CV Sukses Agro supplier movements","ai-team/gpt/c29_template_integration_matrix.md","Core 1","HUB PALU","NEXT STEP - NOT CONNECTED","DATA SUPPLIER CV SUKSES AGRO; live source not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Supplier Movement sheet"
+"Vessel and container registry","NO FILE YET","Core 1","IMO Ship Identification / THE ROIN NEXUS","NEXT STEP - NOT CONNECTED","Hub Palu Drive folder not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Vessel & Container sheet"
+"Competitor market 2026","NO FILE YET","Core 1","HUB PALU","NEXT STEP - NOT CONNECTED","Drive/Sheets source not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Competitor Market sheet"
+"Daily coconut report","NO FILE YET","Core 1","HUB PALU","NEXT STEP - NOT CONNECTED","17:45-18:00 report source not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Daily Diary sheet"
+"Weekly plan vs actual 2026","NO FILE YET","Core 1","HUB PALU","NEXT STEP - NOT CONNECTED","Drive/Sheets source not linked in this session","HUB_PALU_LIVE_TEMPLATE_V2 / Per Week Summary sheet"
+"Pantoloan / Palu port","data/ports.geojson","Core 1","HUB PALU","STRUCTURE ONLY","Verified origin file in repository; exact berth coordinates need field/vendor confirmation","HUB_PALU_LIVE_TEMPLATE_V2 / Port & Hub sheet"

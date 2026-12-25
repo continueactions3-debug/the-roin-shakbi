@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "name": "THE_ROIN_SHAKBI_PORTS_V0_2",
+  "note": "Port reference points, verify exact berth coordinates before operational use. No fake live vessel data.",
+  "features": [
+    {"type":"Feature","properties":{"code":"PALU_PANTOLOAN","name":"Pantoloan Port, Palu","role":"HUB PALU main port"},"geometry":{"type":"Point","coordinates":[119.8561,-0.7106]}},
+    {"type":"Feature","properties":{"code":"SURABAYA","name":"Tanjung Perak, Surabaya","role":"Corridor origin"},"geometry":{"type":"Point","coordinates":[112.725,-7.207]}},
+    {"type":"Feature","properties":{"code":"TOLI_TOLI","name":"Toli-Toli Port","role":"Regional port"},"geometry":{"type":"Point","coordinates":[120.82,1.045]}},
+    {"type":"Feature","properties":{"code":"BITUNG","name":"Bitung Port","role":"Regional port"},"geometry":{"type":"Point","coordinates":[125.19,1.44]}},
+    {"type":"Feature","properties":{"code":"BAUBAU","name":"Baubau Port","role":"Regional port"},"geometry":{"type":"Point","coordinates":[122.6,-5.47]}}
+  ]
+}

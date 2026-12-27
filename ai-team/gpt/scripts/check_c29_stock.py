@@ -1,5 +1,6 @@
 import argparse
 import csv
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 
@@ -31,20 +32,32 @@ def check_stock_csv(path: Path) -> list[str]:
 
         seen_ids: set[str] = set()
         for line, row in enumerate(reader, start=2):
+            if not any(str(value).strip() for value in row.values() if value is not None):
+                continue
+
             movement_id = (row["movement_id"] or "").strip()
             if not movement_id:
-                continue
-            if movement_id in seen_ids:
+                errors.append(f"line {line}: missing movement_id")
+            elif movement_id in seen_ids:
                 errors.append(f"line {line}: duplicate movement_id {movement_id}")
-            seen_ids.add(movement_id)
+            if movement_id:
+                seen_ids.add(movement_id)
 
             try:
-                opening = float(row["opening_qty"])
-                stock_in = float(row["in_qty"])
-                stock_out = float(row["out_qty"])
-                closing = float(row["closing_qty"])
-            except (TypeError, ValueError):
+                opening = Decimal(row["opening_qty"].strip())
+                stock_in = Decimal(row["in_qty"].strip())
+                stock_out = Decimal(row["out_qty"].strip())
+                closing = Decimal(row["closing_qty"].strip())
+            except (AttributeError, InvalidOperation, ValueError):
                 errors.append(f"line {line}: quantities must be numeric")
+                continue
+            if not all(quantity.is_finite() for quantity in (
+                opening,
+                stock_in,
+                stock_out,
+                closing,
+            )):
+                errors.append(f"line {line}: quantities must be finite")
                 continue
 
             if min(opening, stock_in, stock_out, closing) < 0:

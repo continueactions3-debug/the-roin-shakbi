@@ -9,11 +9,11 @@ Use `c29_stock_movement_template.csv` as the minimum schema. Add extra original 
 For row 2 onward, if the row is completed:
 
 ```text
-=IF(A2="","",IF(OR(I2="",J2="",G2=""),"",G2+I2-J2))
+=IF(A2="","",IF(OR(H2="",I2="",J2=""),"",H2+I2-J2))
 ```
 
 Where:
-- `G` = opening quantity
+- `H` = opening quantity
 - `I` = in quantity
 - `J` = out quantity
 - `K` = closing quantity
@@ -21,14 +21,14 @@ Where:
 For a live balance:
 
 ```text
-=IF(K2="", "MISSING CLOSING", IF(K2=(G2+I2-J2), "OK", "BALANCE MISMATCH"))
+=IF(K2="", "MISSING CLOSING", IF(K2=(H2+I2-J2), "OK", "BALANCE MISMATCH"))
 ```
 
 ## Drop/loss checks
 1. Duplicate movement IDs: `=COUNTIF($A:$A,A2)>1`
-2. Missing supplier for stock-in: `=AND(I2>0,C2="")`
-3. Missing customer/other destination for stock-out: `=AND(J2>0,F2="")`
-4. Negative opening, in, or out: `=OR(G2<0,I2<0,J2<0)`
+2. Missing supplier for stock-in: `=AND(I2>0,D2="")`
+3. Missing customer/other destination for stock-out: `=AND(J2>0,E2="")`
+4. Negative opening, in, or out: `=OR(H2<0,I2<0,J2<0)`
 5. Stock movement without source: `=OR(L2="",M2="",N2="")`
 6. Stock cannot be negative: `=IF(K2<0,"NEGATIVE STOCK","")`
 
